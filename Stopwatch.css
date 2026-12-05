@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.stopwatch-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #080d1c,
+        #111c35,
+        #080d1c
+    );
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+}
+
+.stopwatch-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 45px 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+}
+
+.subtitle {
+    color: #38bdf8;
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.stopwatch-card h1 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.time-box span {
+    color: #38bdf8;
+    font-size: clamp(35px, 8vw, 55px);
+    font-weight: 700;
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box small {
+    color: #94a3b8;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.timer b {
+    color: white;
+    font-size: 35px;
+    margin-top: -20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.buttons button {
+    border: none;
+    padding: 13px 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.start {
+    background: #16a34a;
+    box-shadow: 0 5px 20px rgba(22, 163, 74, 0.25);
+}
+
+.stop {
+    background: #dc2626;
+    box-shadow: 0 5px 20px rgba(220, 38, 38, 0.25);
+}
+
+.reset {
+    background: #2563eb;
+    box-shadow: 0 5px 20px rgba(37, 99, 235, 0.25);
+}
+
+.buttons button:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.2);
+}
+
+.buttons button:active {
+    transform: scale(0.95);
+}
+
+.footer {
+    color: #64748b;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 40px;
+}
+
+@media (max-width: 400px) {
+    .stopwatch-card {
+        padding: 35px 15px;
+    }
+
+    .timer {
+        gap: 8px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .buttons button {
+        padding: 12px 18px;
+    }
+}
